@@ -17,6 +17,8 @@
   "margin_date": "20261130",
   "margin_bal": 4310.65,
   "margin_chg": 8.93,
+  "margin_px_date": "20261130",
+  "margin_ratio": 168.12,
   "pc_ratio": 60.44,
   "pc_date": "20261130",
   "foreign_fut_net_oi": -109983.0,
@@ -28,7 +30,7 @@
   "otc": 303.09,
   "otc_chg": 17.32,
   "stale_fields": [],
-  "fetched_at": "2026-12-01T11:13+08:00"
+  "fetched_at": "2026-12-01T12:16+08:00"
  },
  "us": {
   "real10y": 2.79,
