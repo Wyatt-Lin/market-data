@@ -19,8 +19,8 @@
   "fut_close": 41159.0,
   "otc": 324.92,
   "otc_chg": 14.0,
-  "fetched_at": "2026-12-03T23:19+08:00",
-  "snapshot_date": "2026-12-03",
+  "fetched_at": "2026-12-04T00:06+08:00",
+  "snapshot_date": "2026-12-04",
   "session_date": "2026-12-03",
   "turnover": 7834.12,
   "dealer_self": 42.22,
@@ -107,5 +107,5 @@
   "us10y_live_pct": -1.024,
   "oil_note": "WTI 與 Brent 漲跌方向相反且差距大，可能是期貨換月，請以新聞報價為準"
  },
- "updated_at": "2026-12-03T23:19+08:00"
+ "updated_at": "2026-12-04T00:06+08:00"
 }
