@@ -1,5 +1,14 @@
 [
  {
+  "Date": "20261203",
+  "PutVolume": "163922",
+  "CallVolume": "135571",
+  "PutCallVolumeRatio%": "120.91",
+  "PutOI": "80475",
+  "CallOI": "112034",
+  "PutCallOIRatio%": "71.83"
+ },
+ {
   "Date": "20261202",
   "PutVolume": "369704",
   "CallVolume": "379895",
@@ -196,14 +205,5 @@
   "PutOI": "76050",
   "CallOI": "159184",
   "PutCallOIRatio%": "47.77"
- },
- {
-  "Date": "20261102",
-  "PutVolume": "148092",
-  "CallVolume": "157966",
-  "PutCallVolumeRatio%": "93.75",
-  "PutOI": "69770",
-  "CallOI": "113305",
-  "PutCallOIRatio%": "61.58"
  }
 ]
