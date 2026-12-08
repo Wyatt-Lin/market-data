@@ -1,5 +1,14 @@
 [
  {
+  "Date": "20261207",
+  "PutVolume": "118282",
+  "CallVolume": "148921",
+  "PutCallVolumeRatio%": "79.43",
+  "PutOI": "68712",
+  "CallOI": "125246",
+  "PutCallOIRatio%": "54.86"
+ },
+ {
   "Date": "20261204",
   "PutVolume": "410297",
   "CallVolume": "414267",
@@ -178,32 +187,5 @@
   "PutOI": "72387",
   "CallOI": "141416",
   "PutCallOIRatio%": "51.19"
- },
- {
-  "Date": "20261106",
-  "PutVolume": "430380",
-  "CallVolume": "567391",
-  "PutCallVolumeRatio%": "75.85",
-  "PutOI": "42414",
-  "CallOI": "106751",
-  "PutCallOIRatio%": "39.73"
- },
- {
-  "Date": "20261105",
-  "PutVolume": "248411",
-  "CallVolume": "342039",
-  "PutCallVolumeRatio%": "72.63",
-  "PutOI": "71835",
-  "CallOI": "162941",
-  "PutCallOIRatio%": "44.09"
- },
- {
-  "Date": "20261104",
-  "PutVolume": "435537",
-  "CallVolume": "512374",
-  "PutCallVolumeRatio%": "85.00",
-  "PutOI": "49447",
-  "CallOI": "100151",
-  "PutCallOIRatio%": "49.37"
  }
 ]
