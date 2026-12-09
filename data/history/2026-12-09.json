@@ -19,8 +19,8 @@
   "margin_chg": 14.54,
   "margin_px_date": "20261208",
   "margin_ratio": 160.64,
-  "pc_ratio": 54.86,
-  "pc_date": "20261207",
+  "pc_ratio": 50.57,
+  "pc_date": "20261208",
   "foreign_fut_net_oi": -97085.0,
   "foreign_fut_date": "20261208",
   "fut_close": 38887.0,
@@ -29,10 +29,8 @@
   "otc_date": "2026-12-08",
   "otc": 304.39,
   "otc_chg": 4.26,
-  "stale_fields": [
-   "pc_date=20261207"
-  ],
-  "fetched_at": "2026-12-09T07:47+08:00"
+  "stale_fields": [],
+  "fetched_at": "2026-12-09T08:21+08:00"
  },
  "us": {
   "real10y": 2.89,
