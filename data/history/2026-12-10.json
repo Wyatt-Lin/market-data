@@ -33,7 +33,7 @@
    "foreign_fut_date=20261209",
    "margin_date=20261209"
   ],
-  "fetched_at": "2026-12-10T17:58+08:00"
+  "fetched_at": "2026-12-10T18:27+08:00"
  },
  "us": {
   "real10y": 2.88,
@@ -57,9 +57,9 @@
   "dxy_broad": 124.5892,
   "dxy_broad_date": "2026-12-04",
   "dxy_broad_chg": -0.0262,
-  "vix": 21.4,
+  "vix": 21.48,
   "vix_date": "2026-12-10",
-  "vix_pct": 3.232,
+  "vix_pct": 3.618,
   "vix3m": 22.08,
   "vix3m_date": "2026-12-09",
   "vix3m_pct": -3.243,
@@ -84,25 +84,25 @@
   "rut": 2734.8601,
   "rut_date": "2026-12-09",
   "rut_pct": 0.676,
-  "wti": 82.05,
+  "wti": 82.58,
   "wti_date": "2026-12-10",
-  "wti_pct": 0.049,
-  "brent": 89.84,
+  "wti_pct": 0.695,
+  "brent": 90.44,
   "brent_date": "2026-12-10",
-  "brent_pct": 0.156,
-  "gold": 3788.7,
+  "brent_pct": 0.825,
+  "gold": 3790.2,
   "gold_date": "2026-12-10",
-  "gold_pct": -0.345,
-  "dxy": 104.803,
+  "gold_pct": -0.305,
+  "dxy": 104.754,
   "dxy_date": "2026-12-10",
-  "dxy_pct": 0.146,
-  "usdtwd": 33.051,
+  "dxy_pct": 0.099,
+  "usdtwd": 33.042,
   "usdtwd_date": "2026-12-10",
-  "usdtwd_pct": 0.274,
+  "usdtwd_pct": 0.247,
   "us10y_live": 4.937,
   "us10y_live_date": "2026-12-09",
   "us10y_live_pct": -1.339,
-  "_adr_twd_equiv": 2256.92,
-  "fetched_at": "2026-12-10T17:58+08:00"
+  "_adr_twd_equiv": 2256.31,
+  "fetched_at": "2026-12-10T18:27+08:00"
  }
 }
