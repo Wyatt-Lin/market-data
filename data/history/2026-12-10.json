@@ -19,21 +19,18 @@
   "margin_chg": 1.05,
   "margin_px_date": "20261209",
   "margin_ratio": 158.66,
-  "pc_ratio": 50.57,
-  "pc_date": "20261208",
-  "foreign_fut_net_oi": -97085.0,
-  "foreign_fut_date": "20261208",
-  "fut_close": 39069.0,
-  "fut_night": 38534.0,
-  "fut_night_date": "20261208",
+  "pc_ratio": 52.61,
+  "pc_date": "20261209",
+  "foreign_fut_net_oi": -97463.0,
+  "foreign_fut_date": "20261209",
+  "fut_close": 38633.0,
+  "fut_night": 38942.0,
+  "fut_night_date": "20261209",
   "otc_date": "2026-12-09",
   "otc": 302.13,
   "otc_chg": -2.26,
-  "stale_fields": [
-   "pc_date=20261208",
-   "foreign_fut_date=20261208"
-  ],
-  "fetched_at": "2026-12-10T06:42+08:00"
+  "stale_fields": [],
+  "fetched_at": "2026-12-10T11:43+08:00"
  },
  "us": {
   "real10y": 2.88,
