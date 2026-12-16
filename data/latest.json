@@ -17,17 +17,20 @@
   "foreign_fut_net_oi": -93429.0,
   "foreign_fut_date": "20261215",
   "fut_close": 35967.0,
-  "otc": 280.77,
-  "otc_chg": -6.21,
-  "fetched_at": "2026-12-16T06:42+08:00",
+  "otc": 290.92,
+  "otc_chg": 10.15,
+  "fetched_at": "2026-12-16T14:08+08:00",
   "snapshot_date": "2026-12-16",
   "session_date": "2026-12-15",
   "turnover": 6280.26,
   "dealer_self": 7.19,
   "dealer_hedge": -1.86,
-  "margin_px_date": "20261215",
-  "stale_fields": [],
-  "otc_date": "2026-12-15",
+  "margin_px_date": "20261216",
+  "stale_fields": [
+   "margin_px_date=20261216",
+   "otc_date=2026-12-16"
+  ],
+  "otc_date": "2026-12-16",
   "margin_date": "20261215",
   "fut_night": 36630.0,
   "fut_night_date": "20261215"
@@ -104,5 +107,5 @@
   "us10y_live_pct": -0.412,
   "oil_note": "WTI 與 Brent 漲跌方向相反且差距大，可能是期貨換月，請以新聞報價為準"
  },
- "updated_at": "2026-12-16T06:42+08:00"
+ "updated_at": "2026-12-16T14:08+08:00"
 }
