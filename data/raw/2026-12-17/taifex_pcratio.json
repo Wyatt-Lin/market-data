@@ -1,5 +1,14 @@
 [
  {
+  "Date": "20261216",
+  "PutVolume": "406585",
+  "CallVolume": "436346",
+  "PutCallVolumeRatio%": "93.18",
+  "PutOI": "23937",
+  "CallOI": "71116",
+  "PutCallOIRatio%": "33.66"
+ },
+ {
   "Date": "20261215",
   "PutVolume": "182799",
   "CallVolume": "182187",
