@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-19",
+ "tw": {
+  "session_date": "2026-12-18",
+  "turnover": 10597.04,
+  "taiex": 38437.38,
+  "taiex_chg": 170.15,
+  "taiex_pct": 0.44,
+  "taiex_date": "2026-12-18",
+  "dealer_self": 29.38,
+  "dealer_hedge": -11.57,
+  "foreign": 207.71,
+  "trust": -10.82,
+  "dealer": 17.81,
+  "inst_total": 214.7,
+  "flows_date": "20261218",
+  "margin_date": "20261218",
+  "margin_bal": 4219.64,
+  "margin_chg": -25.62,
+  "margin_px_date": "20261218",
+  "margin_ratio": 158.77,
+  "pc_ratio": 56.87,
+  "pc_date": "20261217",
+  "foreign_fut_net_oi": -101935.0,
+  "foreign_fut_date": "20261217",
+  "fut_close": 38529.0,
+  "fut_night": 37849.0,
+  "fut_night_date": "20261217",
+  "otc_date": "2026-12-18",
+  "otc": 300.16,
+  "otc_chg": -3.46,
+  "stale_fields": [
+   "pc_date=20261217",
+   "foreign_fut_date=20261217"
+  ],
+  "fetched_at": "2026-12-19T01:54+08:00"
+ }
+}
