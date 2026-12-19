@@ -30,7 +30,7 @@
   "otc": 300.16,
   "otc_chg": -3.46,
   "stale_fields": [],
-  "fetched_at": "2026-12-19T08:54+08:00"
+  "fetched_at": "2026-12-19T09:20+08:00"
  },
  "us": {
   "real10y": 2.86,
@@ -66,9 +66,9 @@
   "sox": 10194.4121,
   "sox_date": "2026-12-18",
   "sox_pct": 0.141,
-  "tsm_adr": 355.06,
-  "tsm_adr_date": "2026-12-18",
-  "tsm_adr_pct": -0.563,
+  "tsm_adr": 357.07,
+  "tsm_adr_date": "2026-12-17",
+  "tsm_adr_pct": 7.1,
   "spx": 7301.3301,
   "spx_date": "2026-12-18",
   "spx_pct": 1.455,
@@ -99,7 +99,7 @@
   "us10y_live": 4.979,
   "us10y_live_date": "2026-12-18",
   "us10y_live_pct": 0.161,
-  "_adr_twd_equiv": 2348.44,
-  "fetched_at": "2026-12-19T08:54+08:00"
+  "_adr_twd_equiv": 2361.73,
+  "fetched_at": "2026-12-19T09:20+08:00"
  }
 }
