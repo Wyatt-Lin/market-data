@@ -30,7 +30,7 @@
   "otc": 300.16,
   "otc_chg": -3.46,
   "stale_fields": [],
-  "fetched_at": "2026-12-19T06:43+08:00"
+  "fetched_at": "2026-12-19T08:54+08:00"
  },
  "us": {
   "real10y": 2.86,
@@ -94,12 +94,12 @@
   "dxy_date": "2026-12-18",
   "dxy_pct": 0.369,
   "usdtwd": 33.071,
-  "usdtwd_date": "2026-12-18",
-  "usdtwd_pct": 0.012,
+  "usdtwd_date": "2026-12-19",
+  "usdtwd_pct": -0.084,
   "us10y_live": 4.979,
   "us10y_live_date": "2026-12-18",
   "us10y_live_pct": 0.161,
   "_adr_twd_equiv": 2348.44,
-  "fetched_at": "2026-12-19T06:43+08:00"
+  "fetched_at": "2026-12-19T08:54+08:00"
  }
 }
