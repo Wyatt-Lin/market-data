@@ -30,7 +30,7 @@
   "otc": 304.01,
   "otc_chg": -0.79,
   "stale_fields": [],
-  "fetched_at": "2026-12-23T09:45+08:00"
+  "fetched_at": "2026-12-23T10:24+08:00"
  },
  "us": {
   "real10y": 2.87,
@@ -81,25 +81,25 @@
   "rut": 2676.8665,
   "rut_date": "2026-12-22",
   "rut_pct": -0.697,
-  "wti": 84.13,
+  "wti": 84.06,
   "wti_date": "2026-12-23",
-  "wti_pct": -0.249,
-  "brent": 90.98,
-  "brent_date": "2026-12-22",
-  "brent_pct": 0.408,
-  "gold": 3609.7,
+  "wti_pct": -0.332,
+  "brent": 90.86,
+  "brent_date": "2026-12-23",
+  "brent_pct": -3.237,
+  "gold": 3622.8,
   "gold_date": "2026-12-23",
-  "gold_pct": 0.067,
-  "dxy": 106.149,
+  "gold_pct": 0.43,
+  "dxy": 106.173,
   "dxy_date": "2026-12-21",
-  "dxy_pct": -0.01,
-  "usdtwd": 33.099,
+  "dxy_pct": 0.012,
+  "usdtwd": 33.135,
   "usdtwd_date": "2026-12-23",
-  "usdtwd_pct": 0.252,
+  "usdtwd_pct": 0.361,
   "us10y_live": 5.011,
   "us10y_live_date": "2026-12-22",
   "us10y_live_pct": 0.02,
-  "_adr_twd_equiv": 2370.15,
-  "fetched_at": "2026-12-23T09:45+08:00"
+  "_adr_twd_equiv": 2372.73,
+  "fetched_at": "2026-12-23T10:24+08:00"
  }
 }
