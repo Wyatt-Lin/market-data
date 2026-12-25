@@ -169,41 +169,5 @@
   "PutOI": "68306",
   "CallOI": "113015",
   "PutCallOIRatio%": "60.44"
- },
- {
-  "Date": "20261127",
-  "PutVolume": "237611",
-  "CallVolume": "289506",
-  "PutCallVolumeRatio%": "82.07",
-  "PutOI": "39714",
-  "CallOI": "85100",
-  "PutCallOIRatio%": "46.67"
- },
- {
-  "Date": "20261126",
-  "PutVolume": "151782",
-  "CallVolume": "176676",
-  "PutCallVolumeRatio%": "85.91",
-  "PutOI": "73367",
-  "CallOI": "139680",
-  "PutCallOIRatio%": "52.53"
- },
- {
-  "Date": "20261125",
-  "PutVolume": "424378",
-  "CallVolume": "504421",
-  "PutCallVolumeRatio%": "84.13",
-  "PutOI": "36114",
-  "CallOI": "90639",
-  "PutCallOIRatio%": "39.84"
- },
- {
-  "Date": "20261124",
-  "PutVolume": "116592",
-  "CallVolume": "178544",
-  "PutCallVolumeRatio%": "65.30",
-  "PutOI": "75094",
-  "CallOI": "163394",
-  "PutCallOIRatio%": "45.96"
  }
 ]
