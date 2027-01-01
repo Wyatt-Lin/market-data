@@ -1,0 +1,25 @@
+{
+ "date": "2027-01-02",
+ "tw": {
+  "session_date": "2026-12-31",
+  "turnover": 5500.6,
+  "taiex": 38835.27,
+  "taiex_chg": -240.64,
+  "taiex_pct": -0.62,
+  "taiex_date": "2026-12-31",
+  "dealer_self": 12.22,
+  "dealer_hedge": 7.08,
+  "foreign": -214.71,
+  "trust": -3.95,
+  "dealer": 19.31,
+  "inst_total": -199.35,
+  "flows_date": "20261231",
+  "margin_date": "20261231",
+  "margin_bal": 4218.81,
+  "margin_chg": 16.12,
+  "margin_px_date": "20261231",
+  "margin_ratio": 159.27,
+  "stale_fields": [],
+  "fetched_at": "2027-01-02T04:31+08:00"
+ }
+}

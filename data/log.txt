@@ -10729,3 +10729,36 @@
 2027-01-01T21:43+08:00	history:fred_STLFSI4	ok	1 obs
 2027-01-01T21:43+08:00	history:fred_NFCI	ok	1 obs
 2027-01-01T21:43+08:00	history:fred_DFII10	ok	3 obs
+2027-01-02T04:31+08:00	twse_daily	ok	date=2026-12-31
+2027-01-02T04:31+08:00	twse_flows	ok	
+2027-01-02T04:31+08:00	twse_margin	ok	ratio=159.27
+2027-01-02T04:31+08:00	taifex	ERROR	HTTPError('403 Client Error: Forbidden for url: https://openapi.taifex.com.tw/v1/PutCallRatio')
+2027-01-02T04:31+08:00	tpex	ERROR	https://www.tpex.org.tw/openapi/v1/tpex_mainboard_highlight: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+2027-01-02T04:31+08:00	tpex_index	ERROR	
+2027-01-02T04:32+08:00	history:fmtqik_202612	ok	22 rows
+2027-01-02T04:32+08:00	history:fmtqik_202701	ok	0 rows
+2027-01-02T04:32+08:00	history:twse_days	ok	4 trading days 2026-12-26..2027-01-02
+2027-01-02T04:32+08:00	history:taifex_futContractsDateDown_202612	ERROR	HTTPError('403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown')
+2027-01-02T04:32+08:00	history:taifex_futContractsDateDown_202701	ERROR	HTTPError('403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateDown')
+2027-01-02T04:32+08:00	history:taifex_futDataDown_202612	ERROR	HTTPError('403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown')
+2027-01-02T04:32+08:00	history:taifex_futDataDown_202701	ERROR	HTTPError('403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown')
+2027-01-02T04:32+08:00	history:taifex_fut_daily	ERROR	0 day-sessions
+2027-01-02T04:32+08:00	history:taifex_pcRatioDown_202612	ERROR	HTTPError('403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/pcRatioDown')
+2027-01-02T04:32+08:00	history:taifex_pcRatioDown_202701	ERROR	HTTPError('403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/pcRatioDown')
+2027-01-02T04:32+08:00	history:tpex_fields_202612	ok	close col 4: ['日期', '開市', '最高', '最低', '收市', '漲/跌']
+2027-01-02T04:32+08:00	history:tpex_202612	ok	4 days
+2027-01-02T04:32+08:00	history:tpex_202701	ERROR	no rows; keys=['date', 'tables', 'stat']
+2027-01-02T04:32+08:00	history:tpex_openapi	ERROR	0 days
+2027-01-02T04:32+08:00	history:yahoo_TWD=X	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_2330.TW	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_^SOX	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_^GSPC	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_^IXIC	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_TSM	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_^VIX	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_^VIX3M	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_^MOVE	ok	4 days
+2027-01-02T04:32+08:00	history:yahoo_^TNX	ok	4 days
+2027-01-02T04:32+08:00	history:fred_STLFSI4	ERROR	0 obs
+2027-01-02T04:32+08:00	history:fred_NFCI	ERROR	0 obs
+2027-01-02T04:32+08:00	history:fred_DFII10	ok	3 obs
