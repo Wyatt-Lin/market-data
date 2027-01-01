@@ -19,11 +19,8 @@
   "margin_chg": 16.12,
   "margin_px_date": "20261231",
   "margin_ratio": 159.27,
-  "otc_date": "2026-12-31",
-  "otc": 302.22,
-  "otc_chg": 2.26,
   "stale_fields": [],
-  "fetched_at": "2027-01-01T10:45+08:00"
+  "fetched_at": "2027-01-01T21:43+08:00"
  },
  "us": {
   "real10y": 2.9,
@@ -53,10 +50,10 @@
   "vix3m": 19.8,
   "vix3m_date": "2026-12-31",
   "vix3m_pct": 3.556,
-  "move": 100.2939,
+  "move": 100.29,
   "move_date": "2026-12-31",
-  "move_pct": 13.147,
-  "sox": 9339.9209,
+  "move_pct": 13.143,
+  "sox": 9339.9199,
   "sox_date": "2026-12-31",
   "sox_pct": -1.595,
   "tsm_adr": 339.09,
@@ -65,18 +62,18 @@
   "spx": 7265.6099,
   "spx_date": "2026-12-31",
   "spx_pct": -0.898,
-  "nasdaq": 24493.168,
+  "nasdaq": 24493.1699,
   "nasdaq_date": "2026-12-31",
   "nasdaq_pct": -0.957,
   "dow": 49520.7812,
   "dow_date": "2026-12-31",
   "dow_pct": -0.884,
-  "rut": 2621.4421,
+  "rut": 2621.4399,
   "rut_date": "2026-12-31",
   "rut_pct": -0.897,
-  "dxy": 107.447,
+  "dxy": 107.44,
   "dxy_date": "2026-12-31",
-  "dxy_pct": 0.418,
+  "dxy_pct": 0.411,
   "usdtwd": 33.0668,
   "usdtwd_date": "2026-12-31",
   "usdtwd_pct": 0.184,
@@ -84,6 +81,6 @@
   "us10y_live_date": "2026-12-31",
   "us10y_live_pct": 2.848,
   "_adr_twd_equiv": 2242.52,
-  "fetched_at": "2027-01-01T10:45+08:00"
+  "fetched_at": "2027-01-01T21:43+08:00"
  }
 }
