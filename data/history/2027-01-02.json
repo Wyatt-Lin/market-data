@@ -20,7 +20,7 @@
   "margin_px_date": "20261231",
   "margin_ratio": 159.27,
   "stale_fields": [],
-  "fetched_at": "2027-01-02T06:42+08:00"
+  "fetched_at": "2027-01-02T10:13+08:00"
  },
  "us": {
   "real10y": 2.9,
@@ -81,6 +81,6 @@
   "us10y_live_date": "2026-12-31",
   "us10y_live_pct": 2.848,
   "_adr_twd_equiv": 2242.52,
-  "fetched_at": "2027-01-02T06:42+08:00"
+  "fetched_at": "2027-01-02T10:13+08:00"
  }
 }
